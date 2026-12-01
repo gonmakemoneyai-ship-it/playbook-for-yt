@@ -10,20 +10,26 @@ style notes come from print sources.
 
 Keep quotation marks out of the voice text: in the prompt, quotes are reserved for spoken lines.
 
-**EN (prompt version):**
+**EN (prompt version), v2, proposed for test 02:**
 > Male, early 30s, Dominican Spanish speaker from Santo Domingo. Warm, medium-low baritone voice,
-> smooth, confident and smiling. Brisk conversational pace with clear articulation of names and
-> numbers. Moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings
-> only in casual asides, bright Caribbean sing-song melody. No rural features, no r-to-l swaps, no
-> exaggeration. Upbeat, charismatic energy of a knowledgeable fan at a studio desk. Never shouting,
+> smooth and confident. Brisk conversational pace with clear articulation of names and numbers.
+> Moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings only in
+> casual asides, bright Caribbean sing-song melody. No rural features, no r-to-l swaps, no exaggeration.
+> Relaxed, unforced delivery of a knowledgeable fan talking basketball with a friend. Never shouting,
 > never mocking.
 
+v2 keeps the v1 **timbre and accent sentences word for word** and only changes the delivery: it drops
+"smiling" and replaces "Upbeat, charismatic energy of a knowledgeable fan at a studio desk" with the
+relaxed line above. The owner rejected the presenter-style enthusiasm of test 01.
+(v1, used in test 01: "…smooth, confident and smiling… Upbeat, charismatic energy of a knowledgeable
+fan at a studio desk…")
+
 **ES (reference):**
-> Hombre dominicano de unos 32 años, capitaleño. Voz cálida de barítono medio-grave, segura y
-> sonriente. Ritmo ágil y conversacional, nombres y cifras bien articulados. Acento urbano dominicano
+> Hombre dominicano de unos 32 años, capitaleño. Voz cálida de barítono medio-grave, suave y
+> segura. Ritmo ágil y conversacional, nombres y cifras bien articulados. Acento urbano dominicano
 > moderado: aspiración suave de algunas "s" finales, terminaciones "-ao" solo en comentarios relajados,
 > entonación caribeña melodiosa. Sin rasgos rurales, sin cambiar la "r" por "l", sin exageraciones.
-> Energía alegre y carismática de fanático conocedor. Nunca grita ni caricaturiza.
+> Entrega relajada y natural de un fanático conocedor hablando de baloncesto con un amigo. Nunca grita ni caricaturiza.
 
 Write dialogue in **standard spelling** (e.g. "está", "lado") and let the voice description carry the
 accent. Respelling the words (e.g. "tá", "lao") pushes the model toward caricature and can hurt lip
@@ -33,14 +39,33 @@ sync. Use clipped forms only where a Dominican would also write them ("pa'lante"
 
 - About 32, from Santo Domingo with family in Santiago, so he can reference the Cibao without using
   its accent. Played school and club ball, a regular at TBS games, follows Dominicans in the NBA and abroad.
-- **Energy 7/10:** warm, smiling and confident. He peaks briefly on a highlight, then goes back to
-  calm analysis. Never shouty. Dominican fans criticize constant shouting and catchphrase-heavy narration [V].
+- **Energy 5/10 on camera (revised 2026-12-01 after the owner's rejection of test 01):** a real
+  commentator in an ordinary conversation, not a presenter. Relaxed and opinionated, thinking out loud.
+  Dominican fans criticize constant shouting and catchphrase-heavy narration [V].
 - **Register:** educated and colloquial. Grammar is standard; the Dominican flavor comes from word
   choice, melody and rhythm.
 - **Humor:** affectionate *relajo* about rivalries such as Metros vs. Leones or the capital vs. the
   Cibao. He laughs at himself first and never imitates a regional accent.
 - **Facts first:** statistics and names are always said clearly. Use one Dominicanism every
   15–20 seconds at most.
+
+## 2b. On-camera behavior (what reads as a real person)
+
+Owner verdict on test 01: eye contact, expressions, posture and gestures read as "a programmed AI
+spokesperson". Observed in the owner's reference video (`reference-library/videos/ref-01-basketball.mp4`):
+a real host at a studio microphone, studied frame by frame. He is not Dominican, but the behavior transfers.
+
+- **The head is almost never still:** small tilts and turns, chin rising and dropping with the phrasing.
+- **Gaze drifts off the lens mid-thought,** down and to the side. The eyes often half-close or squint
+  while he forms a thought. He does not hold constant eye contact.
+- **Expression is mostly neutral-relaxed,** with brief half-smiles. No sustained grin, no big reactions.
+- **Hands rarely enter the frame.** The tight shoulders-up framing leans slightly into the microphone.
+- **Dominican conversational shows** (*Hablan los Expertos*, *Abriendo el Podcast*, *Cuarto y Medio*) are
+  multi-host conversations at microphones [V, from section 5 sources], so "talking with a co-host just
+  off camera" is the natural frame. Watching their actual footage was not possible from this environment.
+
+**Prompt consequence:** describe the situation and the qualities above. Never script individual smiles,
+blinks, eyebrow lifts or gestures.
 
 ## 3. Accent level [V + R]
 

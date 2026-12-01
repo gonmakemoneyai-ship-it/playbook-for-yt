@@ -81,38 +81,44 @@ first reference image (a photo of him at his studio desk)". **Never** write `@Im
 
 ## 4. Rules for every curiosibasket avatar prompt
 
-1. **Attach, don't describe.** Host references: `medias[0]` = host-studio (`8448f631-…`) and
-   `medias[1]` = host-contact-sheet (`f5b7ddb6-…`), both with role `image_references`. Media IDs are in
-   `assets/ASSETS.md`.
-2. **Open with the binding sentence:** say which reference is which (by order and content) and
-   "Use the given images as character and set references, not as literal starting frames." [GOOGLE]
-3. **Order:** references → subject and action → dialogue → voice → setting → camera → realism → audio
-   → exclusions. [HIGGSFIELD: subject/action first, then setting, then camera]
-4. **One continuous shot.** The model makes multi-shot video by default, so always write "In a
-   single unbroken shot … no scene cuts." [GOOGLE]
-5. **Camera:** static, locked-off, eye level. Use real camera terms. [GOOGLE]
-6. **Dialogue:**
-   - Quote only the spoken words, in standard Spanish spelling.
-   - Introduce the line with `He says in Dominican Spanish:`.
-   - Keep the prompt itself in English. English is the only officially evaluated language; Spanish
-     is "may work, results can vary". [GOOGLE] [COMMUNITY]
-7. **Word budget:** speech runs at about **2.8 words/s after the first second**, e.g. about 11
-   words in 5 s, 19 in 8 s and 25 in 10 s. Leave headroom so the line isn't cut off. [COMMUNITY]
-8. **Paste the locked voice description verbatim** from `host-voice.md` in every clip. Voices drift
-   between generations, and identical voice text is the main defense. [COMMUNITY]
-9. **Avoid the frozen opening:** the first frame is already in motion and speech starts within the
-   first half second. Clips can open as a still copy of the reference, so trim it in the edit if it
-   appears. [HIGGSFIELD]
-10. **Lip sync:** one speaking face, no music under dialogue, keep the microphone off the mouth, and
-    no big head turns while talking. [COMMUNITY]
-11. **Realism:** ask for real skin texture (visible pores, natural unevenness, no airbrushing, no
-    beauty filter, no waxy or glossy skin), natural blinking, small unhurried movements, and two
-    anatomically correct hands. [TRANSFER]
-12. **Exclusions go inside the prompt** (there is no negative-prompt field) [GOOGLE]: "No captions,
-    no subtitles, no on-screen text, no watermarks, no music, no scene cuts, no camera movement.
-    Nothing else is spoken after the last word." [GOOGLE] [COMMUNITY]
-13. **Don't over-specify.** Omni needs less instruction than Veo, so spend the words on identity,
-    performance and intent. [GOOGLE, via community copy of DeepMind's guide]
+> **CORRECTION 2026-12-01:** test 01 (reference-to-video with scripted expressions) was **rejected by the
+> owner** for identity drift and an artificial "AI spokesperson" performance. The rules below replace
+> the earlier version.
+
+**Generation method**
+
+1. **Use image-to-video for the host.** `mode: "image-to-video"`, with the real studio photo as the literal
+   first frame: `medias: [{value: <host-studio-9x16 media_id>, role: "start_image"}]`. This keeps
+   the original face and set instead of rebuilding them.
+   - Vertical start frame = **plain crop** of the original, `assets/derived/host-studio-9x16.png`. Never regenerate it.
+   - Do not mix `start_image` with `image_references` (not documented by Higgsfield; their CLI docs say
+     not to mix frame and reference slots).
+   - Duration with a single first frame: 3–15 s. [API]
+2. **Open with Google's documented binding sentence:** "Use this image as the starting frame." [GOOGLE]
+   Then: continue it as one unbroken shot of the same man in the same studio, with the same framing
+   and lighting. Keep his face and everything in the frame exactly as in the image.
+
+**Prompt rules**
+
+3. **One continuous shot, static locked-off camera, no cuts.** [GOOGLE]
+4. **Direct the situation, not the face.** Never prescribe individual smiles, blinks, eyebrow lifts or
+   hand gestures. Describe an ordinary moment (mid-conversation with a co-host just off camera) and the
+   behavior qualities: unscripted, understated, relaxed posture, gaze drifting between the co-host
+   and the camera, small spontaneous movement. Say what he is **not**: no presenter enthusiasm, no
+   staring into the lens, no exaggerated reactions. [OWNER FEEDBACK]
+5. **Use ordinary commentary, not promotional greetings**, e.g. opinion lines about a player. [OWNER FEEDBACK]
+6. **Dialogue:** quote only the spoken words, in standard Spanish spelling, introduced with
+   `He says in Dominican Spanish, casually:`. Keep the rest of the prompt in English. [GOOGLE] [COMMUNITY]
+7. **Word budget:** about 2.8 words/s, so about 11 words in 5 s. He is already talking in the start
+   frame: write "he keeps talking from the very first moment" to avoid a silent, frozen opening. [COMMUNITY] [TEST 01]
+8. **Voice:** paste the locked voice description from `host-voice.md` verbatim in every clip. [COMMUNITY]
+9. **Never mention skin, pores or facial texture.** The source photo already carries AI texture
+   artifacts, and naming texture reinforces them. [OWNER FEEDBACK]
+10. **Exclusions inside the prompt** (no negative-prompt field): "No music, no sound effects, no captions,
+    no on-screen text, no scene cuts. Nothing else is spoken after the last word." [GOOGLE] [COMMUNITY]
+11. **Keep prompts short.** Omni needs less instruction than Veo. [GOOGLE]
+12. **Judging realism:** frame and audio metrics are support only. Human realism and identity are
+    judged by the owner watching and listening.
 
 ## 5. Limitations & safety
 
@@ -130,8 +136,9 @@ first reference image (a photo of him at his studio desk)". **Never** write `@Im
 
 ## 6. Verified by our own tests
 
-From avatar test 01, 2026-12-01: two 5 s, 360p, 9:16 reference-to-video clips (see
-`tests/avatar-test-01/PLAN.md`).
+From avatar test 01, 2026-12-01: two 5 s, 360p, 9:16 reference-to-video clips, **REJECTED by the owner**
+(identity changed between clips; mannerisms read as a programmed AI spokesperson). See
+`tests/avatar-test-01/PLAN.md`. The technical facts below still hold.
 
 - **Reference order is kept.** Higgsfield sends `image_references` to the model in `medias[]` order, so
   "the first reference image" = `medias[0]`.
@@ -154,9 +161,9 @@ From avatar test 01, 2026-12-01: two 5 s, 360p, 9:16 reference-to-video clips (s
 
 ## 7. Still open
 
-1. The accent level, word accuracy and "curiosibasket" pronunciation, pending the owner's review.
-2. Voice consistency across clips, and whether a revoice pass is needed.
-3. Skin texture and logo fidelity at 720p/1080p.
+1. Does image-to-video from the real photo keep identity and read as human? Test 02.
+2. The Dominican accent level, word accuracy and voice consistency across clips.
+3. Logo and face fidelity at 720p/1080p.
 
 ## 8. Sources
 

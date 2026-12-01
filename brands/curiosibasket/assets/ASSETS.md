@@ -33,6 +33,7 @@ that match their real format. Base names are exactly as requested.
 |---|---|---|
 | host-studio.png | `8448f631-6826-4f8a-b633-c2cd1ae59134` | `image_references` (reference-to-video) or `start_image` (image-to-video) |
 | host-contact-sheet.png | `f5b7ddb6-b60c-4eac-922c-9c01d141b3e9` | `image_references` (identity lock) |
+| derived/host-studio-9x16.png (plain 9:16 crop) | `d2679781-89a6-4a73-b57d-80ecd5725ed0` | `start_image` (image-to-video). **Preferred host input since test 02** |
 | curiosibasket-logo.jpg | *not uploaded yet* | Local motion graphics only; never needed in avatar generations |
 
 Reuse these IDs instead of re-uploading. If an ID ever stops resolving, re-upload the

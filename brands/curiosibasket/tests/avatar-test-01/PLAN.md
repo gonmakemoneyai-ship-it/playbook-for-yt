@@ -1,6 +1,25 @@
 # Avatar test 01 — two 5 s Gemini Omni Flash 1.2 clips at 360p
 
-Status: **generated 2026-12-01 (owner-approved, 7.5 credits). Awaiting owner review.**
+Status: **❌ REJECTED by the owner on 2026-12-01. Not approved for production.** (generated with owner
+approval; 7.5 credits spent)
+
+## Owner verdict (verbatim summary)
+
+> Both avatar tests failed my quality standards. The facial identity changes between clips, and the
+> mannerisms look artificial. His eye contact, facial expressions, posture and gestures feel like a
+> programmed AI spokesperson rather than a real Dominican basketball commentator. Technical
+> measurements are not sufficient to establish human realism or identity consistency.
+
+Root causes and corrections (applied in `../avatar-test-02/`):
+1. **Reference-to-video rebuilds the face and the set from scratch**, which causes identity drift between
+   clips. → Use **image-to-video** with the original studio photo (a plain 9:16 crop) as the literal start frame.
+2. **Over-directed performance:** scripted smiles, eyebrow lifts, hand gestures and "talk to the
+   camera like a TV host" produced a spokesperson. → Stop prescribing individual expressions and gestures.
+   Ask for an ordinary conversational moment instead.
+3. **Promotional greeting lines and an "upbeat, charismatic" voice brief** push toward presenter
+   enthusiasm. → Use ordinary commentary and a relaxed, unforced delivery.
+4. **Claude's frame and audio metrics passed clips the owner rejected.** Metrics are support only;
+   the owner's eye and ear decide realism and identity.
 The exact request bodies, including the final owner-revised prompts, are in `requests.json`.
 
 ## Shared settings (both clips)

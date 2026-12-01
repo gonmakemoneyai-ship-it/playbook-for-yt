@@ -1,0 +1,17 @@
+{
+  "test": {
+    "model": "gemini_omni_flash_1_2",
+    "mode": "image-to-video",
+    "duration": 5,
+    "resolution": "360p",
+    "aspect_ratio": "9:16",
+    "count": 1,
+    "medias": [
+      {
+        "value": "d2679781-89a6-4a73-b57d-80ecd5725ed0",
+        "role": "start_image"
+      }
+    ],
+    "prompt": "Use this image as the starting frame. Continue it as one unbroken, unedited shot of the same man in the same studio, with the same framing and lighting. Keep his face and everything in the frame exactly as in the image. Only he is visible.\n\nHe is already in the middle of an ordinary basketball conversation with a co-host sitting just off camera, and he keeps talking from the very first moment. He says in Dominican Spanish, casually, as his honest opinion: \"Pero mira, ese muchacho tiene talento. Lo que necesita es más minutos.\"\n\nUnscripted, understated, real-person behavior, like a moment from a Dominican sports podcast: relaxed posture close to the microphone, his gaze drifting naturally between his co-host and the camera while he thinks, and only small spontaneous movement. He is not a presenter: no performed enthusiasm, no staring into the lens, no exaggerated reactions.\n\nVoice: Male, early 30s, Dominican Spanish speaker from Santo Domingo. Warm, medium-low baritone voice, smooth and confident. Brisk conversational pace with clear articulation of names and numbers. Moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings only in casual asides, bright Caribbean sing-song melody. No rural features, no r-to-l swaps, no exaggeration. Relaxed, unforced delivery of a knowledgeable fan talking basketball with a friend. Never shouting, never mocking.\n\nStatic, locked-off camera. Audio: his voice close on the desk microphone with quiet studio room tone. No music, no sound effects, no captions, no on-screen text, no scene cuts. Nothing else is spoken after the last word."
+  }
+}
