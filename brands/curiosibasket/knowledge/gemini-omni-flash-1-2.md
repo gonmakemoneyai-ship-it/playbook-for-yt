@@ -128,17 +128,37 @@ first reference image (a photo of him at his studio desk)". **Never** write `@Im
 - Non-English dialogue has an error rate: one community test found at least one wrong word in 12 %
   of Spanish clips. Check transcripts word for word. [COMMUNITY]
 
-## 6. Open questions (answer with tests)
+## 6. Verified by our own tests
 
-1. Does Higgsfield keep the `image_references` order, so "first reference image" = `medias[0]`?
-2. How good are the Dominican accent, word accuracy and lip sync in Spanish?
-3. Does quoted dialogue ever appear as burned-in text?
-4. How stable is the voice across two clips with identical voice text?
-5. Do the host references pass the likeness filter every time?
-6. How well are identity, the polo logo and the set kept in a 9:16 reframe of a 16:9 reference?
-7. Do the brand name ("curiosibasket") and Dominicanisms come out correctly?
+From avatar test 01, 2026-12-01: two 5 s, 360p, 9:16 reference-to-video clips (see
+`tests/avatar-test-01/PLAN.md`).
 
-## 7. Sources
+- **Reference order is kept.** Higgsfield sends `image_references` to the model in `medias[]` order, so
+  "the first reference image" = `medias[0]`.
+- **The host references passed the likeness filter** (2 of 2 jobs).
+- **Quoted Spanish dialogue was spoken, not drawn on screen.** No burned-in captions.
+- **Lip sync aligned** (0 ms offset by mouth-motion/voice-energy correlation) in both clips.
+- **A 9:16 recomposition of the 16:9 studio works.** Identity, microphone and set were kept and the
+  camera stayed locked off.
+- **The output is 360×640 at 24 fps**, AAC 48 kHz stereo, about −18 LUFS. A seed is returned but cannot be set.
+- **Always include "starts speaking within the first half second."** The one clip without it opened
+  with 1.3 s of silence and a still face.
+- **"His right hand" was rendered as the screen-right hand** (his anatomical left). If it matters, write
+  "the hand on the right side of the frame".
+- **Embroidered logo and lettering come out garbled** (expected limitation).
+- **Voice pitch came out higher than "medium-low baritone"** (median F0 ~167 and ~193 Hz). Possible
+  drift between clips. Pending the owner's listening review.
+- **Results download from `d8j0ntlcm91z4.cloudfront.net`.** Inputs are on `d2ol7oe51mr4n9.cloudfront.net`;
+  uploads go to `upload.higgsfield.ai` (PUT with `If-None-Match: *`). All three hosts must be allowed
+  in the environment's network settings.
+
+## 7. Still open
+
+1. The accent level, word accuracy and "curiosibasket" pronunciation, pending the owner's review.
+2. Voice consistency across clips, and whether a revoice pass is needed.
+3. Skin texture and logo fidelity at 720p/1080p.
+
+## 8. Sources
 
 - Google Omni skill (1.2): https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-omni-flash-api/SKILL.md · update PR https://github.com/google-gemini/gemini-skills/pull/97
 - Google cookbook: https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb
