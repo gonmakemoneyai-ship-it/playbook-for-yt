@@ -65,5 +65,4 @@ original file and update this table.
 
 ## Reference library
 
-See `../reference-library/README.md`. The basketball reference video mentioned in the
-2026-12-01 brief was **not attached** to that session and still needs to be supplied.
+See `../reference-library/README.md` (reference video `ref-01-basketball.mp4`, saved 2026-12-01).

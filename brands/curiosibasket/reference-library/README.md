@@ -1,16 +1,10 @@
 # curiosibasket — Reference Library
 
-Creative references (other creators' videos, style references, archival material) that inform
-direction but are **not** brand-owned assets. Never publish reference material directly; study it.
+Creative references supplied by the brand owner. Study material only: never publish them directly.
+Stored byte-identical and read-only. Verify with `sha256sum -c videos.sha256` from this folder.
 
-## Videos (`videos/`)
+| File | Supplied | Format (verified) | Original upload name | SHA-256 |
+|---|---|---|---|---|
+| `videos/ref-01-basketball.mp4` | 2026-12-01 by brand owner | MP4, H.264 576×1024 (9:16) 30 fps + AAC stereo 44.1 kHz, 102.07 s, 17.6 MB | `6c4311fe-v15044gf0000dbgjrevog65ttc6397j0.mp4` | `39ea5bfd1cec5723aca97c5452c4d80ff00b17cf13c23df95a5b02e6cb5e03c8` |
 
-| File | Source / owner | Date added | Analysis |
-|---|---|---|---|
-| *(pending)* basketball reference video | supplied by brand owner | — | **Not received.** The 2026-12-01 brief referred to an attached basketball reference video, but only three images were attached to that session. Upload it (or share a link) and it will be stored here unmodified and analyzed in `analysis/`. |
-
-## Analysis notes (`analysis/`)
-
-One markdown file per reference: script/transcript, hook (first 3 s), beat map with timestamps,
-shot list and composition, transitions, graphics/caption style, music and SFX, pacing (cuts per
-10 s), what to adopt, what to avoid.
+Creative analysis of this reference is done by Director V3 during production.
