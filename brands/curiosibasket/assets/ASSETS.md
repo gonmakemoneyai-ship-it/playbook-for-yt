@@ -63,19 +63,6 @@ original file and update this table.
   graphics need a clean master (transparent PNG or SVG). Request the original logo file from the
   brand owner; if unavailable, a clean cutout can be made into `assets/derived/` (never overwrite the original).
 
-## Brand palette (sampled from the logo original)
-
-| Token | Hex | Use |
-|---|---|---|
-| Curiosi Red | `#E3342A` | Primary accent, key words in captions, logo-led graphics |
-| Deep Red | `#C8281A` | Shadows/gradients on red elements |
-| Ink Black | `#0B0B0B` | Backgrounds, strokes, lower-thirds |
-| Pure White | `#FFFFFF` | Text, outlines |
-| Host Blue (wardrobe only) | royal blue polo | Not a brand colour — never use it as a graphic colour; never recolour the polo |
-
-Use the palette for graphics, captions and transitions. Do **not** force it onto real footage,
-real team uniforms or archival imagery.
-
 ## Reference library
 
 See `../reference-library/README.md`. The basketball reference video mentioned in the
