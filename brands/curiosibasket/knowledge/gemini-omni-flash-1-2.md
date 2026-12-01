@@ -159,9 +159,18 @@ From avatar test 01, 2026-12-01: two 5 s, 360p, 9:16 reference-to-video clips, *
   uploads go to `upload.higgsfield.ai` (PUT with `If-None-Match: *`). All three hosts must be allowed
   in the environment's network settings.
 
+From avatar test 02 (image-to-video, 5 s, 360p, 9:16), awaiting the owner's verdict:
+- **The start frame is honored exactly.** Set, microphone and the **correct polo logo** are preserved,
+  which is better than reference-to-video.
+- **Unchoreographed, conversation-framed prompting produced off-camera gaze, eye closures and a late
+  glance back.** This is far less presenter-like than test 01.
+- **The face still drifts within ~1.5 s** (slimmer, more sculpted hair and beard) despite "preserve his
+  exact facial identity".
+
 ## 7. Still open
 
-1. Does image-to-video from the real photo keep identity and read as human? Test 02.
+1. Owner verdict on test 02's realism and identity. If drift is the blocker, the next documented lever is
+   `end_image` = the same start frame (first+last-frame mode, 3–10 s).
 2. The Dominican accent level, word accuracy and voice consistency across clips.
 3. Logo and face fidelity at 720p/1080p.
 

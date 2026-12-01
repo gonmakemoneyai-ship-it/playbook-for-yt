@@ -10,25 +10,26 @@ style notes come from print sources.
 
 Keep quotation marks out of the voice text: in the prompt, quotes are reserved for spoken lines.
 
-**EN (prompt version), v2, proposed for test 02:**
+**EN (prompt version), v3, owner-approved 2026-12-01 for test 02:**
 > Male, early 30s, Dominican Spanish speaker from Santo Domingo. Warm, medium-low baritone voice,
 > smooth and confident. Brisk conversational pace with clear articulation of names and numbers.
-> Moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings only in
-> casual asides, bright Caribbean sing-song melody. No rural features, no r-to-l swaps, no exaggeration.
-> Relaxed, unforced delivery of a knowledgeable fan talking basketball with a friend. Never shouting,
-> never mocking.
+> Authentic, moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings
+> only in casual asides. No rural features, no r-to-l swaps, no exaggeration. Relaxed, unforced
+> delivery of a knowledgeable fan talking basketball with a friend. Never shouting, never mocking.
 
-v2 keeps the v1 **timbre and accent sentences word for word** and only changes the delivery: it drops
-"smiling" and replaces "Upbeat, charismatic energy of a knowledgeable fan at a studio desk" with the
-relaxed line above. The owner rejected the presenter-style enthusiasm of test 01.
-(v1, used in test 01: "…smooth, confident and smiling… Upbeat, charismatic energy of a knowledgeable
-fan at a studio desk…")
+History:
+- v1 (test 01, rejected) had "smiling", "bright Caribbean sing-song melody" and "Upbeat, charismatic energy…".
+- v2 dropped the presenter energy.
+- v3 also removed the **sing-song melody** at the owner's request: "I want an authentic Dominican
+  accent, not an exaggerated imitation."
+
+The timbre and accent features are otherwise unchanged across versions.
 
 **ES (reference):**
 > Hombre dominicano de unos 32 años, capitaleño. Voz cálida de barítono medio-grave, suave y
 > segura. Ritmo ágil y conversacional, nombres y cifras bien articulados. Acento urbano dominicano
-> moderado: aspiración suave de algunas "s" finales, terminaciones "-ao" solo en comentarios relajados,
-> entonación caribeña melodiosa. Sin rasgos rurales, sin cambiar la "r" por "l", sin exageraciones.
+> moderado y auténtico: aspiración suave de algunas "s" finales, terminaciones "-ao" solo en comentarios
+> relajados. Sin rasgos rurales, sin cambiar la "r" por "l", sin exageraciones.
 > Entrega relajada y natural de un fanático conocedor hablando de baloncesto con un amigo. Nunca grita ni caricaturiza.
 
 Write dialogue in **standard spelling** (e.g. "está", "lado") and let the voice description carry the
@@ -77,7 +78,7 @@ Target: **urban Santo Domingo, educated-relaxed (about 2 on a 0–4 scale).**
 | Keep a clear s in numbers, names and stats | r → l ("Puelto Rico") [V: popular/eastern feature] |
 | "-ao" and "pa'" only in relaxed asides | Intrusive hypercorrect s [V: socially marked] |
 | Non-inverted questions, e.g. "¿Qué tú crees?" [V] | Expletive "ello" (Cibao rural) [V] |
-| Warm Caribbean melody, stretched vowel only on the big reveal ("¡Bruuutal!") | Swallowing whole syllables in data lines |
+| Natural Dominican intonation; never an exaggerated melody or imitation (owner, 2026-12-01) | Swallowing whole syllables in data lines |
 
 Sources: Klump, PUCMM (regional r/l features); López Morales and Alba (s-weakening drops with
 education); Bradley 2006 (hypercorrect s); Acento on Cibao "i"; Harvard ReVista on Dominican
