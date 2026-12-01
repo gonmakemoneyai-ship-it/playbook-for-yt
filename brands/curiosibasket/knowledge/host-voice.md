@@ -8,10 +8,12 @@ style notes come from print sources.
 
 ## 1. Locked voice description (use verbatim in every Gemini generation)
 
+Keep quotation marks out of the voice text: in the prompt, quotes are reserved for spoken lines.
+
 **EN (prompt version):**
 > Male, early 30s, Dominican Spanish speaker from Santo Domingo. Warm, medium-low baritone voice,
 > smooth, confident and smiling. Brisk conversational pace with clear articulation of names and
-> numbers. Moderate urban Dominican accent: soft aspiration of some final "s", relaxed "-ao" endings
+> numbers. Moderate urban Dominican accent: soft aspiration of some final s sounds, relaxed -ao endings
 > only in casual asides, bright Caribbean sing-song melody. No rural features, no r-to-l swaps, no
 > exaggeration. Upbeat, charismatic energy of a knowledgeable fan at a studio desk. Never shouting,
 > never mocking.
