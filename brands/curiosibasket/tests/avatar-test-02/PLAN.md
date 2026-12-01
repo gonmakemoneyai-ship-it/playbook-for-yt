@@ -1,6 +1,13 @@
 # Avatar test 02 — one 5 s image-to-video clip at 360p
 
-Status: **generated 2026-12-01 (owner-approved, 3.75 credits). Awaiting the owner's personal review. Not approved for production.**
+Status: **❌ REJECTED by the owner on 2026-12-01. Not approved for production.** (generated with owner approval; 3.75 credits spent)
+
+## Owner verdict
+
+> Test 02 is rejected. The facial identity, expressions, mannerisms, movements and overall appearance
+> still look excessively AI-generated.
+
+Root-cause analysis and the proposed new strategy: `knowledge/avatar-strategy-v2.md`.
 Exact request body: `request.json`.
 Follows the corrected rules in `knowledge/gemini-omni-flash-1-2.md` §4 (after the test 01 rejection).
 
